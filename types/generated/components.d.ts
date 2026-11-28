@@ -179,7 +179,18 @@ export interface SharedInterventions extends Struct.ComponentSchema {
     displayName: 'Interventions';
   };
   attributes: {
-    intervention: Schema.Attribute.Enumeration<['National', 'R\u00E9gional']>;
+    intervention: Schema.Attribute.Enumeration<
+      [
+        'National',
+        'R\u00E9gional',
+        'D\u00E9partemental',
+        'Territorial',
+        'Local',
+        'Europ\u00E9en',
+        'Intercommunal',
+        'International',
+      ]
+    >;
   };
 }
 
@@ -201,7 +212,7 @@ export interface SharedObjectifs extends Struct.ComponentSchema {
   };
   attributes: {
     objectif: Schema.Attribute.Enumeration<
-      ['impulser', 'structurer', 'p\u00E9renisser', 'rayonner ']
+      ['impulser', 'structurer', 'p\u00E9renniser', 'rayonner ']
     >;
   };
 }

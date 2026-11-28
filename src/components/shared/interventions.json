@@ -9,7 +9,13 @@
       "type": "enumeration",
       "enum": [
         "National",
-        "Régional"
+        "Régional",
+        "Départemental",
+        "Territorial",
+        "Local",
+        "Européen",
+        "Intercommunal",
+        "International"
       ]
     }
   },

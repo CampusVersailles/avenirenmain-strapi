@@ -28,7 +28,8 @@ const ACTEUR_ENUM_MAP: Record<string, string> = {
 const OBJECTIF_ENUM_MAP: Record<string, string> = {
   impulser: "impulser",
   structurer: "structurer",
-  perenisser: "pérenisser",
+  perenisser: "pérenniser",
+  perenniser: "pérenniser",
   rayonner: "rayonner ",
 };
 
@@ -45,6 +46,12 @@ const BESOIN_ENUM_MAP: Record<string, string> = {
 const INTERVENTION_ENUM_MAP: Record<string, string> = {
   national: "National",
   regional: "Régional",
+  local: "Local",
+  departemental: "Départemental",
+  territorial: "Territorial",
+  europeen: "Européen",
+  international: "International",
+  intercommunal: "Intercommunal",
 };
 
 function normalizeForLookup(value: string): string {
@@ -278,7 +285,7 @@ async function main() {
       };
 
       const existing = await app.documents(DISPOSITIF_UID).findFirst({
-        filters: { titre },
+        filters: { titre, sousTitre: record.structure },
       });
 
       if (dryRun) {
